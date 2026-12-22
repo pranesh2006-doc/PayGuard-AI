@@ -445,6 +445,8 @@ Built with ❤️ by:
 | Team Member |
 |---|
 | Pranesh |
+| kishore |
+| pavithran |
 | Yamuna Rani |
 | Elakkeya |
 | Deva Prasanna |
